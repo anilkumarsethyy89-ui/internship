@@ -1,0 +1,162 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f8f8f8;
+}
+nav {
+  display: flex;
+  background: #343a40;
+  padding: 1rem;
+  color: #fff;
+  align-items: center;
+  justify-content: space-between;
+}
+nav .heading {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+nav .navbar ul {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+nav .navbar ul li a {
+  color: #fff;
+  text-decoration: none;
+  padding: 7px 14px;
+  border-radius: 5px;
+  transition: background 0.3s;
+}
+nav .navbar ul li a:hover {
+  background: #495057;
+}
+.sideMenuButton {
+  display: none;
+  font-size: 2rem;
+  cursor: pointer;
+}
+.sideNavigationBar {
+  height: 100vh;
+  width: 0;
+  position: fixed;
+  z-index: 2;
+  top: 0;
+  right: 0;
+  background: #343a40;
+  overflow-x: hidden;
+  transition: 0.5s;
+  padding-top: 60px;
+}
+.sideNavigationBar a {
+  padding: 8px 24px;
+  text-decoration: none;
+  font-size: 1.2rem;
+  color: #fff;
+  display: block;
+  transition: 0.3s;
+}
+.sideNavigationBar .closeButton {
+  position: absolute;
+  top: 20px;
+  right: 25px;
+}
+.line {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 4rem 2rem;
+  background: #fff;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+.side1 h1 {
+  font-size: 2rem;
+}
+.side1 button {
+  background: #6c63ff;
+  color: #fff;
+  border: none;
+  padding: 10px 30px;
+  margin-top: 20px;
+  border-radius: 4px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+.side1 button:hover {
+  background: #5952d4;
+}
+.side2 img {
+  max-width: 100%;
+  border-radius: 8px;
+}
+section.about {
+  padding: 3rem 0;
+  background: #f0f0f9;
+}
+section .title {
+  text-align: center;
+  color: #343a40;
+  margin-bottom: 30px;
+  font-size: 1.5rem;
+}
+.boxes {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+.box {
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(52, 58, 64, 0.1);
+  padding: 20px;
+  width: 220px;
+  text-align: center;
+}
+.topic {
+  font-weight: bold;
+  color: #6c63ff;
+  margin-bottom: 12px;
+}
+section.contact {
+  background: #fff;
+  padding: 3rem 0;
+}
+section.contact .content {
+  max-width: 350px;
+  margin: auto;
+  text-align: center;
+}
+section.contact input, section.contact button {
+  display: block;
+  width: 100%;
+  margin-bottom: 12px;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+section.contact button {
+  background: #6c63ff;
+  color: #fff;
+  border: none;
+  font-size: 1rem;
+  cursor: pointer;
+}
+section.contact button:hover {
+  background: #5952d4;
+}
+footer {
+  background: #343a40;
+  color: #fff;
+  text-align: center;
+  padding: 1rem 0;
+  position: relative;
+  width: 100%;
+}
+@media screen and (max-width: 800px) {
+  .line { flex-direction: column; }
+  .boxes { flex-direction: column; gap: 12px; }
+  nav .navbar { display: none; }
+  .sideMenuButton { display: block; }
+}

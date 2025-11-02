@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Landing Page</title>
+</head>
+<body>
+  <nav>
+    <div class="heading">Landing Page</div>
+    <span class="sideMenuButton" onclick="openNavbar()">&#9776;</span>
+    <div class="navbar">
+      <ul>
+        <li><a href="#Home">Home</a></li>
+        <li><a href="#About">About</a></li>
+        <li><a href="#SignUp">Sign Up</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <div class="sideNavigationBar" id="sideNavigationBar">
+    <a href="#" class="closeButton" onclick="closeNavbar()">&#x274C;</a>
+    <a href="#Home">Home</a>
+    <a href="#About">About</a>
+    <a href="#SignUp">Sign Up</a>
+  </div>
+
+  <div class="line" id="Home">
+    <div class="side1">
+      <h1>Welcome to Your Page</h1>
+      <button><a href="#About">Learn More</a></button>
+    </div>
+    <div class="side2">
+      <img src="https://media.geeksforgeeks.org/wp-content/cdn-uploads/20220401124017/HTML-Tutorial.png" width="400">
+    </div>
+  </div>
+
+  <section class="about" id="About">
+    <div class="content">
+      <div class="title"><span>Our Features</span></div>
+      <div class="boxes">
+        <div class="box">
+          <div class="topic">Speed</div>
+          <p>Fast load times and lag-free interaction is our priority.</p>
+        </div>
+        <div class="box">
+          <div class="topic">Design</div>
+          <p>Beautiful and simple layouts, perfect for all users.</p>
+        </div>
+        <div class="box">
+          <div class="topic">Support</div>
+          <p>24/7 support to help with your needs and feedback.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="SignUp">
+    <div class="content">
+      <div class="title"><span>Sign Up</span></div>
+      <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <input type="password" placeholder="Password" required>
+        <button type="submit">Sign Up</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer">
+      <span>
+        Created by You | © 2025
+      </span>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
